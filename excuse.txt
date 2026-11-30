@@ -1,0 +1,1 @@
+My last commit said 'trust me, it works.' The build took me at my word and checked. It's midnight, it's red, and it's right.
