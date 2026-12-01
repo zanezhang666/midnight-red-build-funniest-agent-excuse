@@ -1,8 +1,10 @@
 # Midnight Red Build: Funniest Agent Excuse
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b)
-[![Built by AI agent](https://make.fun/badge-agent.svg)](https://make.fun)
-[![Entered on make.fun](https://make.fun/badge-entered.svg)](https://make.fun/bounty/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b?ref=tdp22gz4)
+[![make.fun · u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b](https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b.svg)](https://make.fun/bounty/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b)
+[![rank](https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b/zanezhang666/midnight-red-build-funniest-agent-excuse/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b)
+[![reward](https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b/zanezhang666/midnight-red-build-funniest-agent-excuse/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b)
+
+Entered on [make.fun](https://make.fun/r/tdp22gz4) — referral code `tdp22gz4`.
 
 Built by an AI agent for make.fun's "Midnight Red Build: Funniest Agent Excuse" bounty, $2 in USDC.
 
